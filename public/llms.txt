@@ -7,41 +7,41 @@
 ## Pages
 
 ### בית
-https://example.com
+https://global-reiki-healing-circle.zappy5.app
 חוויה רוחנית גלובלית של ריפוי מרחוק, איזון ואנרגיה חיובית. הצטרפו מהבית למדיטציה משותפת ללא צורך בניסיון קודם. התחברו לשלווה פנימית עוד היום.
 
 ### אודות
-https://example.com/about
+https://global-reiki-healing-circle.zappy5.app/about
 הכירו את החזון של מעגל הריפוי העולמי: חיבור בין אנשים מכל העולם דרך רייקי, שלווה ומודעות. למה אנחנו עושים את זה ואיך תוכלו להיות חלק ממסע הריפוי המשותף.
 
 ### מפגשים
-https://example.com/sessions
+https://global-reiki-healing-circle.zappy5.app/sessions
 היכנסו ללוח המפגשים הקרובים של ריפוי רייקי מרחוק. בחרו תאריך, הירשמו ללא עלות והתכוננו לחוויית איזון רגשי, פיזי ורוחני שתשנה את האנרגיה שלכם.
 
 ### חוויות
-https://example.com/experiences
+https://global-reiki-healing-circle.zappy5.app/experiences
 קראו סיפורים אישיים של משתתפים מכל העולם שחוו ריפוי, שקט פנימי והתעוררות רוחנית. תנו למילים שלהם להדריך אתכם אל החוויה שלכם במעגל הרייקי.
 
 ### צור קשר
-https://example.com/contact
+https://global-reiki-healing-circle.zappy5.app/contact
 יש שאלות על ריפוי רייקי מרחוק? רוצים לשתף או להצטרף? מלאו את הטופס וניצור קשר במהירות. הדרך שלכם אל רוגע, חיבור ואנרגיה מתחדשת מתחילה כאן.
 
 ### תודה - Global Reiki Healing Circle
-https://example.com/thank-you
+https://global-reiki-healing-circle.zappy5.app/thank-you
 Global Reiki Healing Circle - תודה - Global Reiki Healing Circle
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://example.com/privacy
+https://global-reiki-healing-circle.zappy5.app/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://example.com/terms
+https://global-reiki-healing-circle.zappy5.app/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://example.com/accessibility
+https://global-reiki-healing-circle.zappy5.app/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -53,8 +53,8 @@ Information about WCAG compliance and accessibility features.
 - Phone (tel): tel:+50685829191
 
 ### Contact form
-- URL: https://example.com/contact
-- Endpoint: https://example.com/api/email/contact-form
+- URL: https://global-reiki-healing-circle.zappy5.app/contact
+- Endpoint: https://global-reiki-healing-circle.zappy5.app/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -84,6 +84,6 @@ Spiritual Wellness
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://example.com/sitemap.xml
-- Robots: https://example.com/robots.txt
-- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Sitemap (XML): https://global-reiki-healing-circle.zappy5.app/sitemap.xml
+- Robots: https://global-reiki-healing-circle.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://global-reiki-healing-circle.zappy5.app/llms-full.txt

@@ -50,4 +50,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://global-reiki-healing-circle.zappy5.app/sitemap.xml
