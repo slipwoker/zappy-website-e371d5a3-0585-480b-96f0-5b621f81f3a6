@@ -361,7 +361,7 @@ html{box-sizing:border-box;-webkit-text-size-adjust:100%}*,*::before,*::after{bo
     </svg>
   </button>
   
-  <button class="phone-header-btn" data-phone="[business_phone]" aria-label="Call">
+  <button class="phone-header-btn" data-phone="+50685829191" aria-label="Call">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
       <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
     </svg>
@@ -820,7 +820,7 @@ html{box-sizing:border-box;-webkit-text-size-adjust:100%}*,*::before,*::after{bo
         const phoneLinks = document.querySelectorAll('a[href^="tel:"]');
         const phoneNumber = phoneLinks.length > 0 
           ? phoneLinks[0].getAttribute('href').replace('tel:', '')
-          : '[business_phone]';
+          : '+50685829191';
         
         window.location.href = 'tel:' + phoneNumber;
         console.log('[Navbar] Phone button clicked');
@@ -1175,7 +1175,11 @@ html{box-sizing:border-box;-webkit-text-size-adjust:100%}*,*::before,*::after{bo
 </section>
   </main>
   
-  <footer class="site-footer" dir="rtl">
+  
+
+<section class="zappy-block-section" data-zappy-block="1" data-zappy-block-id="blk_663a7ab73d87" data-zappy-block-title="PayPal Donate Button" data-zappy-block-html="PGRpdiBjbGFzcz0icGF5cGFsLWRvbmF0ZS13cmFwcGVyIj4KICA8ZGl2IGNsYXNzPSJwYXlwYWwtY2FyZCI+CiAgICA8ZGl2IGNsYXNzPSJwYXlwYWwtaWNvbiI+CiAgICAgIDxzdmcgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIGZpbGw9Im5vbmUiPgogICAgICAgIDxwYXRoIGQ9Ik0yMC41IDkuNWMwIDMuOC0zLjEgNi45LTYuOSA2LjlIMTAuOGwtLjggNS4ySDcuMWwxLjctMTFoNC44YzMuOCAwIDYuOSAzLjEgNi45IDYuOXoiIGZpbGw9IiMwMDcwRTAiLz4KICAgICAgICA8cGF0aCBkPSJNNy4xIDIxLjZoMi45bC44LTUuMmgyLjhjMy44IDAgNi45LTMuMSA2LjktNi45IDAtMy44LTMuMS02LjktNi45LTYuOUg4LjhMNy4xIDIxLjZ6IiBmaWxsPSIjMDAzMDg3Ii8+CiAgICAgIDwvc3ZnPgogICAgPC9kaXY+CiAgICA8aDM+16rXnteb15Ug15HXntei15LXnCDXlNeo15nXpNeV15k8L2gzPgogICAgPHA+16rXqNeV157Xqteb150g157XkNek16nXqNeqINec16DXlSDXnNeU157XqdeZ15og15XXnNeU16TXmdelINeQ16DXqNeS15nXmdeqINeo15nXpNeV15kg15zXm9ecINeU16LXldec1508L3A+CiAgICA8YSBocmVmPSJodHRwczovL3BheXBhbC5tZS9HbG9iYWxSZWlraUhlYWxpbmciIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBjbGFzcz0icGF5cGFsLWJ0biI+CiAgICAgIDxzdmcgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9ImN1cnJlbnRDb2xvciI+CiAgICAgICAgPHBhdGggZD0iTTIwLjUgOS41YzAgMy44LTMuMSA2LjktNi45IDYuOUgxMC44bC0uOCA1LjJINy4xbDEuNy0xMWg0LjhjMy44IDAgNi45IDMuMSA2LjkgNi45eiIvPgogICAgICA8L3N2Zz4KICAgICAgPHNwYW4+15zXqtep15zXldedINee15DXldeR15jXlyDXkS1QYXlQYWw8L3NwYW4+CiAgICA8L2E+CiAgPC9kaXY+CjwvZGl2Pg==" data-zappy-block-css="LnBheXBhbC1kb25hdGUtd3JhcHBlciB7CiAgZGlzcGxheTogZmxleDsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICBwYWRkaW5nOiA0OHB4IDI0cHg7CiAgYmFja2dyb3VuZDogbGluZWFyLWdyYWRpZW50KDEzNWRlZywgIzEyM0M0NiAwJSwgIzFhNGY1YSAxMDAlKTsKfQoucGF5cGFsLWNhcmQgewogIGJhY2tncm91bmQ6ICNmZmZmZmY7CiAgYm9yZGVyLXJhZGl1czogMTZweDsKICBwYWRkaW5nOiAzNnB4IDMycHg7CiAgdGV4dC1hbGlnbjogY2VudGVyOwogIG1heC13aWR0aDogNDQwcHg7CiAgd2lkdGg6IDEwMCU7CiAgYm94LXNoYWRvdzogMCAxMnB4IDQwcHggcmdiYSgwLDAsMCwwLjI1KTsKfQoucGF5cGFsLWljb24gewogIG1hcmdpbi1ib3R0b206IDE2cHg7Cn0KLnBheXBhbC1jYXJkIGgzIHsKICBmb250LWZhbWlseTogdmFyKC0tZm9udC1oZWFkaW5nLCBzZXJpZik7CiAgY29sb3I6ICMxMjNDNDY7CiAgZm9udC1zaXplOiAxLjM1cmVtOwogIG1hcmdpbjogMCAwIDhweCAwOwp9Ci5wYXlwYWwtY2FyZCBwIHsKICBjb2xvcjogIzZGODE3RTsKICBmb250LXNpemU6IDAuOTVyZW07CiAgbWFyZ2luOiAwIDAgMjRweCAwOwogIGxpbmUtaGVpZ2h0OiAxLjY7Cn0KLnBheXBhbC1idG4gewogIGRpc3BsYXk6IGlubGluZS1mbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAgZ2FwOiAxMHB4OwogIGJhY2tncm91bmQ6ICMwMDcwRTA7CiAgY29sb3I6ICNmZmZmZmY7CiAgdGV4dC1kZWNvcmF0aW9uOiBub25lOwogIHBhZGRpbmc6IDE0cHggMjhweDsKICBib3JkZXItcmFkaXVzOiAxMHB4OwogIGZvbnQtd2VpZ2h0OiA2MDA7CiAgZm9udC1zaXplOiAxcmVtOwogIHRyYW5zaXRpb246IGFsbCAwLjNzIGVhc2U7CiAgYm94LXNoYWRvdzogMCA0cHggMTZweCByZ2JhKDAsMTEyLDIyNCwwLjM1KTsKfQoucGF5cGFsLWJ0bjpob3ZlciB7CiAgYmFja2dyb3VuZDogIzAwMzA4NzsKICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoLTJweCk7CiAgYm94LXNoYWRvdzogMCA2cHggMjRweCByZ2JhKDAsMTEyLDIyNCwwLjQ1KTsKfQ==" data-zappy-block-js="" data-zappy-block-doc="PCFET0NUWVBFIGh0bWw+CjxodG1sPgo8aGVhZD4KPG1ldGEgY2hhcnNldD0idXRmLTgiPgo8bWV0YSBodHRwLWVxdWl2PSJDb250ZW50LVNlY3VyaXR5LVBvbGljeSIgY29udGVudD0iZGVmYXVsdC1zcmMgJ25vbmUnOyBpbWctc3JjIGh0dHBzOiBkYXRhOiBibG9iOjsgbWVkaWEtc3JjIGh0dHBzOiBkYXRhOiBibG9iOjsgc3R5bGUtc3JjICd1bnNhZmUtaW5saW5lJyBodHRwczovL2ZvbnRzLmdvb2dsZWFwaXMuY29tIGh0dHBzOi8vZm9udHMuYnVubnkubmV0OyBmb250LXNyYyBodHRwczogZGF0YTo7IHNjcmlwdC1zcmMgJ3Vuc2FmZS1pbmxpbmUnOyBjb25uZWN0LXNyYyAnbm9uZSc7IGZyYW1lLXNyYyAnbm9uZSc7IGNoaWxkLXNyYyAnbm9uZSc7IG9iamVjdC1zcmMgJ25vbmUnOyBiYXNlLXVyaSAnbm9uZSc7IGZvcm0tYWN0aW9uICdub25lJyI+CjxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MSI+Cjx0aXRsZT5QYXlQYWwgRG9uYXRlIEJ1dHRvbjwvdGl0bGU+CjxzdHlsZT5odG1sLGJvZHl7bWFyZ2luOjA7cGFkZGluZzowO2JhY2tncm91bmQ6dHJhbnNwYXJlbnQ7fSN6YXBweS1ibG9jay1yb290e2Rpc3BsYXk6Zmxvdy1yb290O31ib2R5e2ZvbnQtZmFtaWx5OmluaGVyaXQ7fS5wYXlwYWwtZG9uYXRlLXdyYXBwZXIgewogIGRpc3BsYXk6IGZsZXg7CiAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7CiAgcGFkZGluZzogNDhweCAyNHB4OwogIGJhY2tncm91bmQ6IGxpbmVhci1ncmFkaWVudCgxMzVkZWcsICMxMjNDNDYgMCUsICMxYTRmNWEgMTAwJSk7Cn0KLnBheXBhbC1jYXJkIHsKICBiYWNrZ3JvdW5kOiAjZmZmZmZmOwogIGJvcmRlci1yYWRpdXM6IDE2cHg7CiAgcGFkZGluZzogMzZweCAzMnB4OwogIHRleHQtYWxpZ246IGNlbnRlcjsKICBtYXgtd2lkdGg6IDQ0MHB4OwogIHdpZHRoOiAxMDAlOwogIGJveC1zaGFkb3c6IDAgMTJweCA0MHB4IHJnYmEoMCwwLDAsMC4yNSk7Cn0KLnBheXBhbC1pY29uIHsKICBtYXJnaW4tYm90dG9tOiAxNnB4Owp9Ci5wYXlwYWwtY2FyZCBoMyB7CiAgZm9udC1mYW1pbHk6IHZhcigtLWZvbnQtaGVhZGluZywgc2VyaWYpOwogIGNvbG9yOiAjMTIzQzQ2OwogIGZvbnQtc2l6ZTogMS4zNXJlbTsKICBtYXJnaW46IDAgMCA4cHggMDsKfQoucGF5cGFsLWNhcmQgcCB7CiAgY29sb3I6ICM2RjgxN0U7CiAgZm9udC1zaXplOiAwLjk1cmVtOwogIG1hcmdpbjogMCAwIDI0cHggMDsKICBsaW5lLWhlaWdodDogMS42Owp9Ci5wYXlwYWwtYnRuIHsKICBkaXNwbGF5OiBpbmxpbmUtZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGdhcDogMTBweDsKICBiYWNrZ3JvdW5kOiAjMDA3MEUwOwogIGNvbG9yOiAjZmZmZmZmOwogIHRleHQtZGVjb3JhdGlvbjogbm9uZTsKICBwYWRkaW5nOiAxNHB4IDI4cHg7CiAgYm9yZGVyLXJhZGl1czogMTBweDsKICBmb250LXdlaWdodDogNjAwOwogIGZvbnQtc2l6ZTogMXJlbTsKICB0cmFuc2l0aW9uOiBhbGwgMC4zcyBlYXNlOwogIGJveC1zaGFkb3c6IDAgNHB4IDE2cHggcmdiYSgwLDExMiwyMjQsMC4zNSk7Cn0KLnBheXBhbC1idG46aG92ZXIgewogIGJhY2tncm91bmQ6ICMwMDMwODc7CiAgdHJhbnNmb3JtOiB0cmFuc2xhdGVZKC0ycHgpOwogIGJveC1zaGFkb3c6IDAgNnB4IDI0cHggcmdiYSgwLDExMiwyMjQsMC40NSk7Cn08L3N0eWxlPgo8L2hlYWQ+Cjxib2R5Pgo8ZGl2IGlkPSJ6YXBweS1ibG9jay1yb290Ij4KPGRpdiBjbGFzcz0icGF5cGFsLWRvbmF0ZS13cmFwcGVyIj4KICA8ZGl2IGNsYXNzPSJwYXlwYWwtY2FyZCI+CiAgICA8ZGl2IGNsYXNzPSJwYXlwYWwtaWNvbiI+CiAgICAgIDxzdmcgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIGZpbGw9Im5vbmUiPgogICAgICAgIDxwYXRoIGQ9Ik0yMC41IDkuNWMwIDMuOC0zLjEgNi45LTYuOSA2LjlIMTAuOGwtLjggNS4ySDcuMWwxLjctMTFoNC44YzMuOCAwIDYuOSAzLjEgNi45IDYuOXoiIGZpbGw9IiMwMDcwRTAiLz4KICAgICAgICA8cGF0aCBkPSJNNy4xIDIxLjZoMi45bC44LTUuMmgyLjhjMy44IDAgNi45LTMuMSA2LjktNi45IDAtMy44LTMuMS02LjktNi45LTYuOUg4LjhMNy4xIDIxLjZ6IiBmaWxsPSIjMDAzMDg3Ii8+CiAgICAgIDwvc3ZnPgogICAgPC9kaXY+CiAgICA8aDM+16rXnteb15Ug15HXntei15LXnCDXlNeo15nXpNeV15k8L2gzPgogICAgPHA+16rXqNeV157Xqteb150g157XkNek16nXqNeqINec16DXlSDXnNeU157XqdeZ15og15XXnNeU16TXmdelINeQ16DXqNeS15nXmdeqINeo15nXpNeV15kg15zXm9ecINeU16LXldec1508L3A+CiAgICA8YSBocmVmPSJodHRwczovL3BheXBhbC5tZS9HbG9iYWxSZWlraUhlYWxpbmciIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBjbGFzcz0icGF5cGFsLWJ0biI+CiAgICAgIDxzdmcgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9ImN1cnJlbnRDb2xvciI+CiAgICAgICAgPHBhdGggZD0iTTIwLjUgOS41YzAgMy44LTMuMSA2LjktNi45IDYuOUgxMC44bC0uOCA1LjJINy4xbDEuNy0xMWg0LjhjMy44IDAgNi45IDMuMSA2LjkgNi45eiIvPgogICAgICA8L3N2Zz4KICAgICAgPHNwYW4+15zXqtep15zXldedINee15DXldeR15jXlyDXkS1QYXlQYWw8L3NwYW4+CiAgICA8L2E+CiAgPC9kaXY+CjwvZGl2Pgo8L2Rpdj4KPHNjcmlwdD4KICAgIChmdW5jdGlvbigpewogICAgICB2YXIgSUQgPSAiYmxrXzY2M2E3YWI3M2Q4NyI7CiAgICAgIHZhciBsYXN0ID0gMDsKICAgICAgZnVuY3Rpb24gcm9vdEVsKCl7IHJldHVybiBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnemFwcHktYmxvY2stcm9vdCcpIHx8IGRvY3VtZW50LmJvZHk7IH0KICAgICAgZnVuY3Rpb24gcG9zdEhlaWdodCgpewogICAgICAgIHRyeSB7CiAgICAgICAgICB2YXIgZWwgPSByb290RWwoKTsKICAgICAgICAgIGlmICghZWwpIHJldHVybjsKICAgICAgICAgIHZhciBoID0gTWF0aC5jZWlsKGVsLmdldEJvdW5kaW5nQ2xpZW50UmVjdCgpLmhlaWdodCk7CiAgICAgICAgICBpZiAoIWggfHwgaCA9PT0gbGFzdCkgcmV0dXJuOwogICAgICAgICAgbGFzdCA9IGg7CiAgICAgICAgICBwYXJlbnQucG9zdE1lc3NhZ2UoeyBfX3phcHB5QmxvY2s6IHRydWUsIHR5cGU6ICdyZXNpemUnLCBpZDogSUQsIGhlaWdodDogaCB9LCAnKicpOwogICAgICAgIH0gY2F0Y2ggKGUpIHt9CiAgICAgIH0KICAgICAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoJ2xvYWQnLCBwb3N0SGVpZ2h0KTsKICAgICAgdHJ5IHsgbmV3IFJlc2l6ZU9ic2VydmVyKHBvc3RIZWlnaHQpLm9ic2VydmUocm9vdEVsKCkpOyB9IGNhdGNoIChlKSB7fQogICAgICBzZXRUaW1lb3V0KHBvc3RIZWlnaHQsIDYwKTsgc2V0VGltZW91dChwb3N0SGVpZ2h0LCAzMDApOyBzZXRUaW1lb3V0KHBvc3RIZWlnaHQsIDEwMDApOwogICAgfSkoKTsKICA8L3NjcmlwdD4KPC9ib2R5Pgo8L2h0bWw+"><iframe class="zappy-block-frame" data-zappy-block-frame="blk_663a7ab73d87" title="PayPal Donate Button" loading="lazy" sandbox="allow-scripts" referrerpolicy="no-referrer" style="width:100%;border:0;display:block;min-height:120px;overflow:hidden;"></iframe></section>
+
+<footer class="site-footer" dir="rtl">
   <div class="footer-container">
     <div class="footer-grid">
       <div class="footer-col footer-info-col">
@@ -1197,11 +1201,11 @@ html{box-sizing:border-box;-webkit-text-size-adjust:100%}*,*::before,*::after{bo
         <ul class="footer-contact">
           <li>
             <span class="contact-icon"><i class="fas fa-envelope"></i></span>
-            <span class="contact-text"><a href="mailto:[business_email]">[business_email]</a></span>
+            <span class="contact-text"><a href="mailto:eyalpazarad@gmail.com">eyalpazarad@gmail.com</a></span>
           </li>
           <li>
             <span class="contact-icon"><i class="fas fa-phone"></i></span>
-            <span class="contact-text"><a href="tel:[business_phone]">[business_phone]</a></span>
+            <span class="contact-text"><a href="tel:+50685829191">+50685829191</a></span>
           </li>
           <li><a href="/"><span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
             <span class="contact-text">[business_address]</span></a></li>
@@ -1220,7 +1224,7 @@ html{box-sizing:border-box;-webkit-text-size-adjust:100%}*,*::before,*::after{bo
         <div class="footer-social">
           <a href="#" aria-label="Facebook" data-zappy-social-placeholder="true"><i class="fab fa-facebook-f"></i></a>
           <a href="#" aria-label="Instagram" data-zappy-social-placeholder="true"><i class="fab fa-instagram"></i></a>
-          <a href="#" aria-label="WhatsApp" data-zappy-social-placeholder="true"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://wa.me/50685829191" aria-label="WhatsApp" data-zappy-social-placeholder="true"><i class="fab fa-whatsapp"></i></a>
         </div>
       </div>
     </div>
@@ -1236,7 +1240,7 @@ html{box-sizing:border-box;-webkit-text-size-adjust:100%}*,*::before,*::after{bo
   </div>
 </footer>
   
-  <a href="https://wa.me/[whatsapp_handle]" class="whatsapp-float" aria-label="WhatsApp">
+  <a href="https://wa.me/50685829191" class="whatsapp-float" aria-label="WhatsApp">
     <i class="fab fa-whatsapp"></i>
   </a>
   

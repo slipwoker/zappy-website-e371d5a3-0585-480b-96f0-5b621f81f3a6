@@ -48,7 +48,9 @@ Information about WCAG compliance and accessibility features.
 
 ## How to Contact Us
 
-- (No contact details configured yet.)
+- Email: eyalpazarad@gmail.com
+- Phone: +50685829191
+- Phone (tel): tel:+50685829191
 
 ### Contact form
 - URL: https://example.com/contact
@@ -60,7 +62,7 @@ Information about WCAG compliance and accessibility features.
   - `email` (email, required)
   - `phone` (tel)
   - `message` (textarea)
-  - `privacy_consent` (checkbox)
+  - `privacy_consent` (checkbox, required)
 
 ---
 
