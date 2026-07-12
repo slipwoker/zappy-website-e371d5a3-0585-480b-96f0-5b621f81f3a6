@@ -2,13 +2,13 @@
 
 The Global Reiki Healing Circle is a worldwide remote Reiki healing project that brings together participants from across the globe in a shared experience of peace, balance, and positive energy. The brand carries a serene, spiritually elevated atmosphere with imagery of Earth, light, meditation, nature, and global connection. The project is inclusive and accessible — anyone can join from home with no prior experience — and is supported by an optional donation model. The website will be multilingual (Hebrew, English, Spanish, French, Japanese) and designed to evoke trust, tranquility, and a sense of universal human connection.
 
-Source: https://global-reiki-healing-circle-e371d5a3.zappy5.app
+Source: https://example.com
 
 ---
 
 ## הצטרפו למעגל הריפוי העולמי — Global Reiki Healing Circle
 
-URL: https://global-reiki-healing-circle-e371d5a3.zappy5.app
+URL: https://example.com
 Description: חוויה רוחנית גלובלית של ריפוי מרחוק, איזון ואנרגיה חיובית. הצטרפו מהבית למדיטציה משותפת ללא צורך בניסיון קודם. התחברו לשלווה פנימית עוד היום.
 
 הצטרפו למעגל הריפוי העולמי — Global Reiki Healing Circle
@@ -443,7 +443,7 @@ Description: חוויה רוחנית גלובלית של ריפוי מרחוק, 
 
 ## גלו את הסיפור שמאחורי האנרגיה — Global Reiki Healing Circle
 
-URL: https://global-reiki-healing-circle-e371d5a3.zappy5.app/about
+URL: https://example.com/about
 Description: הכירו את החזון של מעגל הריפוי העולמי: חיבור בין אנשים מכל העולם דרך רייקי, שלווה ומודעות. למה אנחנו עושים את זה ואיך תוכלו להיות חלק ממסע הריפוי המשותף.
 
 גלו את הסיפור שמאחורי האנרגיה — Global Reiki Healing Circle
@@ -800,7 +800,7 @@ Description: הכירו את החזון של מעגל הריפוי העולמי:
 
 ## הזמינו את האנרגיה המרפאה לחייכם — Global Reiki Healing Circle
 
-URL: https://global-reiki-healing-circle-e371d5a3.zappy5.app/sessions
+URL: https://example.com/sessions
 Description: היכנסו ללוח המפגשים הקרובים של ריפוי רייקי מרחוק. בחרו תאריך, הירשמו ללא עלות והתכוננו לחוויית איזון רגשי, פיזי ורוחני שתשנה את האנרגיה שלכם.
 
 הזמינו את האנרגיה המרפאה לחייכם — Global Reiki Healing Circle
@@ -1188,7 +1188,7 @@ PayPal Donation
 
 ## הרגישו את השינוי מבפנים — Global Reiki Healing Circle
 
-URL: https://global-reiki-healing-circle-e371d5a3.zappy5.app/experiences
+URL: https://example.com/experiences
 Description: קראו סיפורים אישיים של משתתפים מכל העולם שחוו ריפוי, שקט פנימי והתעוררות רוחנית. תנו למילים שלהם להדריך אתכם אל החוויה שלכם במעגל הרייקי.
 
 הרגישו את השינוי מבפנים — Global Reiki Healing Circle
@@ -1517,7 +1517,7 @@ Description: קראו סיפורים אישיים של משתתפים מכל ה�
 
 ## פתחו דלת לעולם של אור — Global Reiki Healing Circle
 
-URL: https://global-reiki-healing-circle-e371d5a3.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש שאלות על ריפוי רייקי מרחוק? רוצים לשתף או להצטרף? מלאו את הטופס וניצור קשר במהירות. הדרך שלכם אל רוגע, חיבור ואנרגיה מתחדשת מתחילה כאן.
 
 פתחו דלת לעולם של אור — Global Reiki Healing Circle
@@ -1916,7 +1916,7 @@ Description: יש שאלות על ריפוי רייקי מרחוק? רוצים �
 
 ## מדיניות פרטיות
 
-URL: https://global-reiki-healing-circle-e371d5a3.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2166,7 +2166,7 @@ Global Reiki Healing Circle ("החברה", "אנו", "שלנו") מחויבת ל
 
 ## הצהרת נגישות
 
-URL: https://global-reiki-healing-circle-e371d5a3.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2425,7 +2425,7 @@ Global Reiki Healing Circle מחויבת להנגיש את השירותים לכ
 
 ## תנאי שימוש
 
-URL: https://global-reiki-healing-circle-e371d5a3.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -2703,7 +2703,7 @@ Global Reiki Healing Circle מספקת Spiritual Wellness דרך האתר. הש�
 
 ## תודה - Global Reiki Healing Circle
 
-URL: https://global-reiki-healing-circle-e371d5a3.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: Global Reiki Healing Circle - תודה - Global Reiki Healing Circle
 
 תודה - Global Reiki Healing Circle
